@@ -1,4 +1,4 @@
-# Taiga e2e tests #
+# XMinds TaskDeck e2e tests #
 
 ### Setup ###
 
@@ -13,7 +13,7 @@ webdriver-manager update
 
 ### Usage ###
 
-After taiga-back and taiga-front are running
+After the backend and frontend are running
 
 ```
 webdriver-manager start

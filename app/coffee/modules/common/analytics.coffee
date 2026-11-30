@@ -40,7 +40,7 @@ class AnalyticsService extends taiga.Service
         # activates page tracking
         if @.trackRoutes
             @rootscope.$on @.pageEvent, =>
-                @.trackPage(@.getUrl(), "Taiga")
+                @.trackPage(@.getUrl(), "XMinds TaskDeck")
 
         @.initialized = true
         @.setUserId()

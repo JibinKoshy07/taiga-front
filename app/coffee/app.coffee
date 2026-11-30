@@ -956,7 +956,7 @@ init = ($log, $rootscope, $auth, $events, $analytics, $tagManager, $userPilot, $
     }
     checksley.updateValidators(validators)
 
-    # Taiga Plugins
+    # XMinds TaskDeck plugins
     $rootscope.contribPlugins = @.taigaContribPlugins
     $rootscope.adminPlugins = _.filter(@.taigaContribPlugins, {"type": "admin"})
     $rootscope.authPlugins = _.filter(@.taigaContribPlugins, {"type": "auth"})

@@ -8,7 +8,7 @@ RUN npm ci
 
 COPY . .
 
-# ✅ Correct task for Taiga frontend
+# Build the XMinds TaskDeck frontend
 RUN npx gulp deploy
 
 

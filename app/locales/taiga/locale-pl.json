@@ -40,7 +40,7 @@
         "NEXT": "Następny",
         "LOGOUT": "Wyloguj",
         "EXTERNAL_USER": "zewnętrzny użytkownik",
-        "GENERIC_ERROR": "The Taiga says {{error}}.",
+        "GENERIC_ERROR": "XMinds TaskDeck says {{error}}.",
         "IOCAINE_TEXT": "Ten członek czuje się nieco przytłoczony tym zadaniem. Z czasem z twoją pomocą uodporni się na truciznę iokainy. Na razie może potrzebować przytulenia.",
         "CLIENT_REQUIREMENT": "Wymaganie klienta to nowe wymaganie, które nie było wcześniej oczekiwane i musi być częścią projektu.",
         "TEAM_REQUIREMENT": "Wymaganie zespołowe to wymaganie, które musi istnieć w projekcie, ale nie powinno wiązać się z żadnymi kosztami dla klienta.",
@@ -323,8 +323,8 @@
         }
     },
     "LOGIN": {
-        "PAGE_TITLE": "Logowanie - Taiga",
-        "PAGE_DESCRIPTION": "Logowanie do Taiga, platformy do zarządzania projektami dla startup'ów oraz zwinnych developerów i designerów, którzy potrzebują prostego, ładnego narzędzia, które sprawi, że praca stanie się przyjemnością."
+        "PAGE_TITLE": "Logowanie - XMinds TaskDeck",
+        "PAGE_DESCRIPTION": "Logowanie do XMinds TaskDeck, platformy do zarządzania projektami dla startup'ów oraz zwinnych developerów i designerów, którzy potrzebują prostego, ładnego narzędzia, które sprawi, że praca stanie się przyjemnością."
     },
     "AUTH": {
         "INVITED_YOU": "zaprasza cię do dołączenia do projektu",
@@ -343,12 +343,12 @@
         "ALT_LOGIN": "Lub zaloguj z"
     },
     "LOGIN_FORM": {
-        "ERROR_AUTH_INCORRECT": "System Taiga twierdzi, że Twój login/e-mail lub hasło nie są poprawne.",
-        "SUCCESS": "Witaj w Taiga."
+        "ERROR_AUTH_INCORRECT": "System XMinds TaskDeck twierdzi, że Twój login/e-mail lub hasło nie są poprawne.",
+        "SUCCESS": "Witaj w XMinds TaskDeck."
     },
     "REGISTER": {
-        "PAGE_TITLE": "Rejestracja - Taiga",
-        "PAGE_DESCRIPTION": "Załóż własne konto w Taiga, platformie do zarządzania projektami dla startup'ów i zwinnych deweloperów oraz designerów, którzy chcą prostego, pięknego narzędzia sprawiającego, że praca jest przyjemna."
+        "PAGE_TITLE": "Rejestracja - XMinds TaskDeck",
+        "PAGE_DESCRIPTION": "Załóż własne konto w XMinds TaskDeck, platformie do zarządzania projektami dla startup'ów i zwinnych deweloperów oraz designerów, którzy chcą prostego, pięknego narzędzia sprawiającego, że praca jest przyjemna."
     },
     "REGISTER_FORM": {
         "TITLE": "Utwórz nowe konto (bezpłatnie)",
@@ -361,8 +361,8 @@
         "LINK_LOGIN": "Jesteś już zarejestrowany? Zaloguj się"
     },
     "FORGOT_PASSWORD": {
-        "PAGE_TITLE": "Zapomniałem hasła - Taiga",
-        "PAGE_DESCRIPTION": "Podaj twoją nazwę użytkownika lub e-mail by zdobyć nowe hasło i odzyskać dostęp do Taiga."
+        "PAGE_TITLE": "Zapomniałem hasła - XMinds TaskDeck",
+        "PAGE_DESCRIPTION": "Podaj twoją nazwę użytkownika lub e-mail by zdobyć nowe hasło i odzyskać dostęp do XMinds TaskDeck."
     },
     "FORGOT_PASSWORD_FORM": {
         "TITLE": "Ups, czyżbyś zapomniał hasło?",
@@ -372,10 +372,10 @@
         "LINK_CANCEL": "Nie, zabierz mnie stąd. Chyba je pamiętam.",
         "SUCCESS_TITLE": "Sprawdź swoją skrzynkę mailową!",
         "SUCCESS_TEXT": "Sprawdź swoją skrzynkę!<br />Wysłaliśmy Ci wiadomość e-mail z instrukcją jak ustawić nowe hasło.",
-        "ERROR": "Taiga twierdzi, że nie jesteś jeszcze zarejestrowany"
+        "ERROR": "XMinds TaskDeck twierdzi, że nie jesteś jeszcze zarejestrowany"
     },
     "CHANGE_PASSWORD": {
-        "PAGE_TITLE": "Zmień hasło - Taiga",
+        "PAGE_TITLE": "Zmień hasło - XMinds TaskDeck",
         "SECTION_NAME": "Zmień hasło",
         "FIELD_CURRENT_PASSWORD": "Obecne hasło",
         "PLACEHOLDER_CURRENT_PASSWORD": "Twoje obecne hasło (lub puste, jeśli jeszcze go nie masz)",
@@ -386,25 +386,25 @@
         "ERROR_PASSWORD_MATCH": "Hasła nie są zgodne"
     },
     "CHANGE_PASSWORD_RECOVERY_FORM": {
-        "TITLE": "Ustaw nowe hasło do Taiga",
+        "TITLE": "Ustaw nowe hasło do XMinds TaskDeck",
         "SUBTITLE": "Powinieneś spróbować jeść więcej rzeczy bogatych w żelazo, są dobre dla Twojej pamięci :P",
         "PLACEHOLDER_NEW_PASSWORD": "Nowe hasło",
         "PLACEHOLDER_RE_TYPE_NEW_PASSWORD": "Wpisz ponownie nowe hasło",
         "ACTION_RESET_PASSWORD": "Resetuj hasło",
-        "SUCCESS": "Twoje nowe hasło zostało zapisane w Taiga, Spróbuj zalogować się z jego pomocą."
+        "SUCCESS": "Twoje nowe hasło zostało zapisane w XMinds TaskDeck, Spróbuj zalogować się z jego pomocą."
     },
     "INVITATION": {
-        "PAGE_TITLE": "Akceptowanie zaproszenia - Taiga",
-        "PAGE_DESCRIPTION": "Zaakceptuj zaproszenie, aby dołączyć do projektu w Taiga, platformie do zarządzania projektami dla startup'ów i zwinnych deweloperów oraz designerów, którzy chcą prostego, pięknego narzędzia sprawiającego, że praca jest przyjemna."
+        "PAGE_TITLE": "Akceptowanie zaproszenia - XMinds TaskDeck",
+        "PAGE_DESCRIPTION": "Zaakceptuj zaproszenie, aby dołączyć do projektu w XMinds TaskDeck, platformie do zarządzania projektami dla startup'ów i zwinnych deweloperów oraz designerów, którzy chcą prostego, pięknego narzędzia sprawiającego, że praca jest przyjemna."
     },
     "INVITATION_LOGIN_FORM": {
-        "NOT_FOUND": "Taiga  nie znalazła Twojego zaproszenia",
+        "NOT_FOUND": "XMinds TaskDeck  nie znalazła Twojego zaproszenia",
         "SUCCESS": "Udało Ci się dołączyć do tego projektu. Witaj w {{project_name}}"
     },
     "HOME": {
-        "PAGE_TITLE": "Strona główna - Taiga",
-        "PAGE_DESCRIPTION": "Główna strona Taiga, z Twoimi głównymi projektami i wszystkimi przypisanymi Tobie i obserwowanymi historyjkami użytkownika, zadaniami i zgłoszeniami.",
-        "EMPTY_WORKING_ON": "<strong>Trochę pusto, nieprawdaż?</strong> Zacznij pracować z Taiga a tutaj pojawią się historie, zadania i zgłoszenia nad którymi pracujesz.",
+        "PAGE_TITLE": "Strona główna - XMinds TaskDeck",
+        "PAGE_DESCRIPTION": "Główna strona XMinds TaskDeck, z Twoimi głównymi projektami i wszystkimi przypisanymi Tobie i obserwowanymi historyjkami użytkownika, zadaniami i zgłoszeniami.",
+        "EMPTY_WORKING_ON": "<strong>Trochę pusto, nieprawdaż?</strong> Zacznij pracować z XMinds TaskDeck a tutaj pojawią się historie, zadania i zgłoszenia nad którymi pracujesz.",
         "EMPTY_WATCHING": "Śledź historyjki użytkownika, zadania, zgłoszenia w swoich pojektach i bądź informowany o zmianach ;)",
         "EMPTY_PROJECT_LIST": "Jeszcze nie masz żadnego projektu",
         "WORKING_ON_SECTION": "Pracujesz nad",
@@ -454,7 +454,7 @@
         }
     },
     "PROJECTS": {
-        "PAGE_TITLE": "Moje projekty - Taiga",
+        "PAGE_TITLE": "Moje projekty - XMinds TaskDeck",
         "PAGE_DESCRIPTION": "Lista wszystkich Twoich projektów, możesz zmieniać ich kolejność lub tworzyć nowe.",
         "MY_PROJECTS": "Moje projekty"
     },
@@ -477,7 +477,7 @@
         "TITLE_LIGHTBOX_DELETE_ATTACHMENT": "Usuń załącznik...",
         "MSG_LIGHTBOX_DELETE_ATTACHMENT": "załącznik '{{fileName}}'",
         "ERROR_DELETE_ATTACHMENT": "Nie udało się usunąć załącznika w związku z następującym błędem: {{errorMessage}}",
-        "ERROR_MAX_SIZE_EXCEEDED": "'{{fileName}}' ({{fileSize}}) is too heavy for the Taiga, try it with a file smaller than ({{maxFileSize}})"
+        "ERROR_MAX_SIZE_EXCEEDED": "'{{fileName}}' ({{fileSize}}) is too heavy for XMinds TaskDeck, try it with a file smaller than ({{maxFileSize}})"
     },
     "PAGINATION": {
         "PREVIOUS": "Poprzedni",
@@ -513,8 +513,8 @@
             "LOADING_MESSAGE": "Proszę, nie zamykaj tej strony.",
             "ASYNC_MESSAGE": "Wyślemy Ci wiadomość e-mail, kiedy będziemy gotowi.",
             "SYNC_MESSAGE": "Jeśli pobieranie nie rozpocznie się automatycznie kliknij <a href='{{url}}' download title='Download the dump file'>tutaj</a>.",
-            "ERROR": "The Taiga has some problems generating your dump. Please try it again.",
-            "ERROR_BUSY": "Sorry, the Taiga is experiencing heavy load right now. Please try again in a few minutes."
+            "ERROR": "XMinds TaskDeck has some problems generating your dump. Please try it again.",
+            "ERROR_BUSY": "Sorry, XMinds TaskDeck is experiencing heavy load right now. Please try again in a few minutes."
         },
         "MODULES": {
             "TITLE": "Moduły",
@@ -551,7 +551,7 @@
             "RECRUITING": "Czy ten pojekt szuka uczestników?",
             "RECRUITING_MESSAGE": "Kogo szukasz?",
             "RECRUITING_PLACEHOLDER": "Zdefiniuj jakich profilów szukasz",
-            "FEEDBACK": "Receive feedback from Taiga users?",
+            "FEEDBACK": "Receive feedback from XMinds TaskDeck users?",
             "PUBLIC_PROJECT": "Projekt publiczny",
             "PRIVATE_PROJECT": "Projekt prywatny",
             "PRIVATE_OR_PUBLIC": "Jaka jest różnica między publicznymi a prywatnymi projektami?",
@@ -702,7 +702,7 @@
             "WARNING_DELETE_ROLE": "Be careful! All role estimations will be removed",
             "ERROR_DELETE_ALL": "Nie możesz usunąć wszystkich wartości",
             "EXTERNAL_USER": "Zewnętrzny użytkownik",
-            "NOTE_EXTERNAL_USERS": "Użytkownik zewnętrzny to dowolny użytkownik (zalogowany lub niezalogowany na platformie Taiga), <strong>łącznie z wyszukiwarkami</strong>. Chociaż niezarejestrowani użytkownicy nigdy nie mogą mieć uprawnień do edycji, zarejestrowani użytkownicy mogą, jeśli na to pozwolisz. Jeśli Twój projekt jest prywatny, możesz również kontrolować uprawnienia do przeglądania. <strong>Używaj tej roli ostrożnie</strong>."
+            "NOTE_EXTERNAL_USERS": "Użytkownik zewnętrzny to dowolny użytkownik (zalogowany lub niezalogowany na platformie XMinds TaskDeck), <strong>łącznie z wyszukiwarkami</strong>. Chociaż niezarejestrowani użytkownicy nigdy nie mogą mieć uprawnień do edycji, zarejestrowani użytkownicy mogą, jeśli na to pozwolisz. Jeśli Twój projekt jest prywatny, możesz również kontrolować uprawnienia do przeglądania. <strong>Używaj tej roli ostrożnie</strong>."
         },
         "THIRD_PARTIES": {
             "SECRET_KEY": "Tajny klucz",
@@ -863,7 +863,7 @@
             "CONTACTS": "Kontakty",
             "CONTACTS_EMPTY": "{{username}} jeszcze nie ma kontaktów",
             "CURRENT_USER_CONTACTS_EMPTY": "Jeszcze nie masz kontaktów",
-            "CURRENT_USER_CONTACTS_EMPTY_EXPLAIN": "Ludzie z którymi pracujesz w Taiga staną się Twoimi kontaktami automatycznie.",
+            "CURRENT_USER_CONTACTS_EMPTY_EXPLAIN": "Ludzie z którymi pracujesz w XMinds TaskDeck staną się Twoimi kontaktami automatycznie.",
             "TABS": {
                 "ACTIVITY_TAB": "Oś czasu",
                 "ACTIVITY_TAB_TITLE": "Wyświetl całą aktywność użytkownika",
@@ -933,14 +933,14 @@
             "ACCOUNT_SETTINGS": "Account settings",
             "ACTION_CREATE_PROJECT": "New project",
             "ACTION_CREATE_PROJECT_FIRST": "Create your first project",
-            "ACTION_CREATE_PROJECT_FIRST_TEXT": "You don’t have any projects yet. Create one now, invite your team and start using Taiga to the fullest.",
+            "ACTION_CREATE_PROJECT_FIRST_TEXT": "You don’t have any projects yet. Create one now, invite your team and start using XMinds TaskDeck to the fullest.",
             "VIEW_ALL_PROJECTS": "View all projects",
             "MANAGE_PROJECTS": "Zarządzaj projektami",
             "TITLE_CREATE_PROJECT": "Utwórz projekt",
             "HELP_TITLE": "Pomoc",
             "HOMEPAGE": "Strona startowa",
-            "TAIGA_RESOURCES_TITLE": "Go to Taiga resources",
-            "TAIGA_RESOURCES": "Taiga Resources",
+            "TAIGA_RESOURCES_TITLE": "Go to XMinds TaskDeck resources",
+            "TAIGA_RESOURCES": "XMinds TaskDeck Resources",
             "FEEDBACK_TITLE": "Write to us with your feedback",
             "FEEDBACK": "Ask a question",
             "NOTIFICATIONS_TITLE": "Edytuj ustawienia powiadomień",
@@ -954,8 +954,8 @@
             "DASHBOARD_TITLE": "Dashboard",
             "DISCOVER_TITLE": "Odkryj projekty",
             "DISCOVER": "Odkryj",
-            "TAIGA_COMMUNITY_TITLE": "Przejdź do Społeczności Taiga",
-            "TAIGA_COMMUNITY": "Społeczność Taiga"
+            "TAIGA_COMMUNITY_TITLE": "Przejdź do Społeczności XMinds TaskDeck",
+            "TAIGA_COMMUNITY": "Społeczność XMinds TaskDeck"
         },
         "LIKE_BUTTON": {
             "LIKE": "Like",
@@ -994,7 +994,7 @@
             "DUPLICATE": "Duplicate project",
             "DUPLICATE_DESC": "Start clean and keep your configuration",
             "IMPORT": "Importuj projekt",
-            "IMPORT_DESC": "Import your project from multiple platforms into Taiga",
+            "IMPORT_DESC": "Import your project from multiple platforms into XMinds TaskDeck",
             "INVITE": "Invite to the project",
             "SOLO_PROJECT": "You'll be alone in this project",
             "INVITE_LATER": "(You'll be able to invite more members later)",
@@ -1016,28 +1016,28 @@
         },
         "IMPORT": {
             "TITLE": "Importuj projekt",
-            "DESCRIPTION": "Import your project from multiple platforms into Taiga",
-            "ASYNC_IN_PROGRESS_TITLE": "The Taiga is importing your project",
+            "DESCRIPTION": "Import your project from multiple platforms into XMinds TaskDeck",
+            "ASYNC_IN_PROGRESS_TITLE": "XMinds TaskDeck is importing your project",
             "ASYNC_IN_PROGRESS_MESSAGE": "To może zając kilka minut. <br/> Otrzymasz mail gdy wszystko będzie gotowe.",
             "UPLOAD_IN_PROGRESS_MESSAGE": "Wysłano {{uploadedSize}} z {{totalSize}}",
-            "ERROR": "The Taiga has some problems importing your dump data. Please try again.",
-            "ERROR_TOO_MANY_REQUEST": "Sorry, the Taiga is experiencing heavy load right now. Please try again in a few minutes.",
-            "ERROR_MESSAGE": "The Taiga has some problems importing your dump data: {{error_message}}",
-            "ERROR_MAX_SIZE_EXCEEDED": "'{{fileName}}' ({{fileSize}}) is too heavy for the Taiga, try it with a file smaller than ({{maxFileSize}})",
+            "ERROR": "XMinds TaskDeck has some problems importing your dump data. Please try again.",
+            "ERROR_TOO_MANY_REQUEST": "Sorry, XMinds TaskDeck is experiencing heavy load right now. Please try again in a few minutes.",
+            "ERROR_MESSAGE": "XMinds TaskDeck has some problems importing your dump data: {{error_message}}",
+            "ERROR_MAX_SIZE_EXCEEDED": "'{{fileName}}' ({{fileSize}}) is too heavy for XMinds TaskDeck, try it with a file smaller than ({{maxFileSize}})",
             "SYNC_SUCCESS": "Twój projekt zaimportował się prawidłowo!",
             "IMPORT": "Import",
             "WHO_IS": "Their tasks will be assigned to ...",
-            "WRITE_EMAIL": "Or if you want, write the email that this user uses in Taiga",
+            "WRITE_EMAIL": "Or if you want, write the email that this user uses in XMinds TaskDeck",
             "SEARCH_CONTACT": "Or if you want, search in your contacts",
-            "WRITE_EMAIL_LABEL": "Write the email that this user uses in Taiga",
+            "WRITE_EMAIL_LABEL": "Write the email that this user uses in XMinds TaskDeck",
             "ACCEEDE": "Access",
             "PROJECT_MEMBERS": "Project Members",
-            "PROCESS_DESCRIPTION": "Tell us to whom from Taiga you want to assign the tasks of {{platform}}",
+            "PROCESS_DESCRIPTION": "Tell us to whom from XMinds TaskDeck you want to assign the tasks of {{platform}}",
             "MATCH": "Is <strong>{{user_external}}</strong> the same person as <strong>{{user_internal}}</strong>?",
             "CHOOSE": "Select user",
             "LINKS": "Links with {{platform}}",
             "LINKS_DESCRIPTION": "Do you want to keep the link of each item with the original {{platform}} card?",
-            "WARNING_MAIL_USER": "Note that if the user does not have a Taiga account we will not be able to assign the tasks to them.",
+            "WARNING_MAIL_USER": "Note that if the user does not have a XMinds TaskDeck account we will not be able to assign the tasks to them.",
             "ASSIGN": "Assign",
             "PROJECT_SELECTOR": {
                 "NO_RESULTS": "Nie znaleziono niczego, co spełniałoby podane kryteria.",
@@ -1084,7 +1084,7 @@
                 "SELECTOR": "Import your Taiga project"
             },
             "TRELLO": {
-                "SELECTOR": "Import your Trello boards into Taiga",
+                "SELECTOR": "Import your Trello boards into XMinds TaskDeck",
                 "CHOOSE_PROJECT": "Choose board that you want to import",
                 "NO_PROJECTS": "It seems you have no boards in Trello"
             },
@@ -1092,7 +1092,7 @@
                 "SELECTOR": "Import your GitHub project issues",
                 "CHOOSE_PROJECT": "Find the project you want to import",
                 "NO_PROJECTS": "It seems you have no projects in GitHub",
-                "HOW_DO_YOU_WANT_TO_IMPORT": "How do you want to import your issues into Taiga?",
+                "HOW_DO_YOU_WANT_TO_IMPORT": "How do you want to import your issues into XMinds TaskDeck?",
                 "KANBAN_PROJECT": "As user stories in a kanban project",
                 "KANBAN_PROJECT_DESCRIPTION": "After that you can enable scrum with backlog.",
                 "SCRUM_PROJECT": "As user stories in a scrum project",
@@ -1106,8 +1106,8 @@
                 "NO_PROJECTS": "It seems you have no projects in Asana",
                 "KANBAN_PROJECT": "Kanban",
                 "SCRUM_PROJECT": "Scrum",
-                "CREATE_AS_SCRUM_DESCRIPTION": "The tasks and sub-tasks of your project will be created as Taiga user stories and tasks.",
-                "CREATE_AS_KANBAN_DESCRIPTION": "The tasks and sub-tasks of your project will be created as Taiga user stories and tasks."
+                "CREATE_AS_SCRUM_DESCRIPTION": "The tasks and sub-tasks of your project will be created as XMinds TaskDeck user stories and tasks.",
+                "CREATE_AS_KANBAN_DESCRIPTION": "The tasks and sub-tasks of your project will be created as XMinds TaskDeck user stories and tasks."
             },
             "JIRA": {
                 "SELECTOR": "Import your Jira project and choose how to manage it",
@@ -1118,10 +1118,10 @@
                 "KANBAN_PROJECT": "Kanban",
                 "SCRUM_PROJECT": "Scrum",
                 "ISSUES_PROJECT": "Zgłoszenia",
-                "CREATE_AS_SCRUM_DESCRIPTION": "The issues and sub-issues of your project will be created as Taiga user stories and tasks.",
-                "CREATE_AS_KANBAN_DESCRIPTION": "The issues and sub-issues of your project will be created as Taiga user stories and tasks.",
-                "CREATE_AS_ISSUES_DESCRIPTION": "What do you want to do with sub-issues from the Jira project? (Taiga doesn't allow sub-issues)",
-                "CREATE_NEW_ISSUES": "Convert sub-issues to new Taiga issues",
+                "CREATE_AS_SCRUM_DESCRIPTION": "The issues and sub-issues of your project will be created as XMinds TaskDeck user stories and tasks.",
+                "CREATE_AS_KANBAN_DESCRIPTION": "The issues and sub-issues of your project will be created as XMinds TaskDeck user stories and tasks.",
+                "CREATE_AS_ISSUES_DESCRIPTION": "What do you want to do with sub-issues from the Jira project? (XMinds TaskDeck doesn't allow sub-issues)",
+                "CREATE_NEW_ISSUES": "Convert sub-issues to new XMinds TaskDeck issues",
                 "NOT_CREATE_NEW_ISSUES": "Do not import sub-issues"
             }
         },
@@ -1135,15 +1135,15 @@
             "CONFIRMATION": "Tak, wysyłaj mi wiadomości, aktualizacje produktów i rekomendacje dotyczące Taigi.",
             "SUBSCRIBED": "Jesteś subskrybentem",
             "OPT_OUT": "Będziemy wysyłać tylko istotne wiadomości e-mail (<6 rocznie). Możesz zrezygnować z subskrypcji w dowolnym momencie, wysyłając wiadomość e-mail na adres <a href=\"mailto:support@taiga.io\" target=\"_blank\">support@taiga.io</a> z tematem \"unsubscribe\" lub za pośrednictwem łącza w dowolnym z naszych biuletynów.",
-            "NOTIFY_EXPLANATION": "Będziemy wysyłać Ci informacje o nowościach, aktualizacji produktu i rekomendacje dotyczące Taiga."
+            "NOTIFY_EXPLANATION": "Będziemy wysyłać Ci informacje o nowościach, aktualizacji produktu i rekomendacje dotyczące XMinds TaskDeck."
         }
     },
     "LIGHTBOX": {
         "DELETE_ACCOUNT": {
-            "CONFIRM": "Czy na pewno chcesz usunąć swoje konto z Taiga?",
+            "CONFIRM": "Czy na pewno chcesz usunąć swoje konto z XMinds TaskDeck?",
             "CANCEL": "Powrót do ustawień",
             "ACCEPT": "Usuń konto",
-            "BLOCK_PROJECT": "Note that all projects you own will be <strong>blocked</strong> after you delete your account. If you do not want a particular project to be blocked, make sure you transfer ownership to another existing Taiga member before deleting your account."
+            "BLOCK_PROJECT": "Note that all projects you own will be <strong>blocked</strong> after you delete your account. If you do not want a particular project to be blocked, make sure you transfer ownership to another existing XMinds TaskDeck member before deleting your account."
         },
         "DELETE_PROJECT": {
             "TITLE": "Usuń projekt",
@@ -1168,15 +1168,15 @@
             "INVITE": "Zaproś",
             "CHOOSE_ROLE": "Wybierz rolę",
             "PLACEHOLDER_INVITATION_TEXT": "(Opcjonalne) Dodaj spersonalizowany tekst do zaproszenia. Napisz coś słodziachnego do nowego członka zespołu :)",
-            "HELP_TEXT": "Jeżeli użytkownik jest już zarejestrowany w Taiga, będzie dodany automatycznie. W przeciwnym wypadku otrzyma zaproszenie."
+            "HELP_TEXT": "Jeżeli użytkownik jest już zarejestrowany w XMinds TaskDeck, będzie dodany automatycznie. W przeciwnym wypadku otrzyma zaproszenie."
         },
         "FEEDBACK": {
-            "TITLE": "Wsparcie Taiga",
+            "TITLE": "Wsparcie XMinds TaskDeck",
             "COMMENT": "Leave us a message",
             "ACTION_SEND": "Send Message",
             "YOU_CAN_ALSO": "You can also:",
             "CREATE": "Create an issue on this",
-            "PUBLIC": "public Taiga project",
+            "PUBLIC": "public XMinds TaskDeck project",
             "EMAIL": "Send us a e-mail directly to",
             "SUPPORT": "support@taiga.io",
             "VISIT": "Odwiedź nasze ",
@@ -1496,12 +1496,12 @@
         }
     },
     "ERROR": {
-        "TEXT1": "Something happened and the Taiga has captured the error to be able to work on it.",
+        "TEXT1": "Something happened and XMinds TaskDeck has captured the error to be able to work on it.",
         "NOT_FOUND": "Nie znaleziono",
-        "NOT_FOUND_TEXT": "Błąd 404 - strona której szukasz nie istnieje. Wróć do strony głównej Taiga i zobacz, czy znajdziesz tam to, czego szukasz.",
+        "NOT_FOUND_TEXT": "Błąd 404 - strona której szukasz nie istnieje. Wróć do strony głównej XMinds TaskDeck i zobacz, czy znajdziesz tam to, czego szukasz.",
         "PERMISSION_DENIED": "Dostęp zabroniony",
         "PERMISSION_DENIED_TEXT": "You don't have permission to access this page.",
-        "VERSION_ERROR": "Some other user inside Taiga has changed this before and your changes can't be applied. Save them elsewhere, reload the page and re-apply your changes again or they will be lost."
+        "VERSION_ERROR": "Some other user inside XMinds TaskDeck has changed this before and your changes can't be applied. Save them elsewhere, reload the page and re-apply your changes again or they will be lost."
     },
     "TASKBOARD": {
         "PAGE_TITLE": "{{sprintName}} - Lista zadań sprintu - {{projectName}}",
@@ -1572,7 +1572,7 @@
         "OK": "Wszystko ok",
         "WARNING": "Oops, something went wrong...",
         "WARNING_TEXT": "Twoje zmiany nie zostały zapisane!",
-        "SAVED": "The Taiga saved all your changes!",
+        "SAVED": "XMinds TaskDeck saved all your changes!",
         "CLOSE": "Zamknij powiadomienie",
         "MAIL": "Aktywność",
         "DESKTOP": "Desktop notifications using browser alerts",
@@ -1580,10 +1580,10 @@
     },
     "CANCEL_ACCOUNT": {
         "TITLE": "Unieważnij swoje konto",
-        "SUBTITLE": "We're sorry you are leaving the Taiga, we hope you enjoyed your stay :)",
+        "SUBTITLE": "We're sorry you are leaving XMinds TaskDeck, we hope you enjoyed your stay :)",
         "PLACEHOLDER_INPUT_TOKEN": "unieważnij token konta",
         "ACTION_LEAVING": "Tak, odchodzę!",
-        "SUCCESS": "The Taiga removed your account"
+        "SUCCESS": "XMinds TaskDeck removed your account"
     },
     "CHANGE_EMAIL_FORM": {
         "TITLE": "Zmień swój e-mail",
@@ -1738,7 +1738,7 @@
         },
         "EVENTS": {
             "SECTION_NAME": "Events",
-            "SECTION_DESCRIPTION": "Important events in Taiga header",
+            "SECTION_DESCRIPTION": "Important events in XMinds TaskDeck header",
             "SECTION_DESCRIPTION_EXPANDED": "(direct mentions, updates in items that you are watching...)",
             "COLUMN_ENABLED": "Enabled",
             "COLUMN_PROJECT": "Projekt"
@@ -1746,8 +1746,8 @@
     },
     "USER_PROFILE": {
         "ACTION_USE_GRAVATAR": "Użyj domyślnego obrazu",
-        "ACTION_DELETE_ACCOUNT": "Usuń konto Taiga",
-        "ACTION_DOWNLOAD_PROFILE": "Download Taiga profile",
+        "ACTION_DELETE_ACCOUNT": "Usuń konto XMinds TaskDeck",
+        "ACTION_DOWNLOAD_PROFILE": "Download XMinds TaskDeck profile",
         "ACTION_VERIFY_EMAIL": "Verify your email",
         "CHANGE_EMAIL_SUCCESS": "<strong>Sprawdź swoją skrzynkę e-mail!</strong><br />Wysłaliśmy wiadomość z instrukcjami.",
         "VERIFY_EMAIL_SUCCESS": "<strong>Check your inbox!</strong><br />We have sent you an email<br />with instructions on how to verify your address",
@@ -1798,7 +1798,7 @@
         "LINK": "Jeśli chcesz się dowiedzieć jak tego używać odwiedź nasz support",
         "LINK_TITLE": "Odwiedź nasz support",
         "HINT1_TITLE": "Czy wiesz, że możesz eksportować i importować projekty?",
-        "HINT1_TEXT": "Dzięki temu możesz przenieść wszystkie swoje dane z jednej instalacji Taiga do drugiej.",
+        "HINT1_TEXT": "Dzięki temu możesz przenieść wszystkie swoje dane z jednej instalacji XMinds TaskDeck do drugiej.",
         "HINT2_TITLE": "Czy wiesz, że możesz tworzyć niestandardowe pola?",
         "HINT2_TEXT": "Teams can now create custom fields as a flexible means to enter specific data useful for their particular workflow.",
         "HINT3_TITLE": "Reorder your projects to feature those most relevant to you.",
@@ -1841,7 +1841,7 @@
         "US_REMOVED_FROM_MILESTONE": "{{username}} has added the user story {{obj_name}} to the backlog",
         "BLOCKED": "Użytkownik {{username}} zablokował {{obj_name}}",
         "UNBLOCKED": "Użytkownik {{username}} odblokował {{obj_name}}",
-        "NEW_USER": "Nowy użytkownik{{username}} dołączył do Taiga",
+        "NEW_USER": "Nowy użytkownik{{username}} dołączył do XMinds TaskDeck",
         "ITEM_TYPES": {
             "USERSTORY": "User Story",
             "ISSUE": "Zgłoszenie",
@@ -1868,7 +1868,7 @@
     "EXTERNAL_APP": {
         "PAGE_TITLE": "An external app requires authentication",
         "PAGE_DESCRIPTION": "An external app requires authentication",
-        "AUTHORIZATION_REQUEST": "Authorize {{application}} to use your Taiga account?",
+        "AUTHORIZATION_REQUEST": "Authorize {{application}} to use your XMinds TaskDeck account?",
         "LOGIN_WITH_ANOTHER_USER": "Login with another user",
         "AUTHORIZE_APP": "Authorize app",
         "CANCEL": "Anuluj"
@@ -1892,11 +1892,11 @@
             "STEP3": {
                 "TITLE": "Obserwujesz",
                 "TEXT1": "And right here you will find the ones in your projects that you want to know about.",
-                "TEXT2": "Już korzystasz z Taiga ;)"
+                "TEXT2": "Już korzystasz z XMinds TaskDeck ;)"
             },
             "STEP4": {
                 "TITLE": "Zaczynajmy",
-                "TEXT1": "Możesz zacząć od stworzenia swojego pierwszego projektu w Taiga.",
+                "TEXT1": "Możesz zacząć od stworzenia swojego pierwszego projektu w XMinds TaskDeck.",
                 "TEXT2": "Powodzenia!"
             }
         },
@@ -1936,8 +1936,8 @@
         }
     },
     "DISCOVER": {
-        "PAGE_TITLE": "Discover projects - Taiga",
-        "PAGE_DESCRIPTION": "Searchable directory of Public Projects in Taiga. Explore backlogs, timelines, issues, and teams. Check out the most liked or most active projects. Filter by Kanban or Scrum.",
+        "PAGE_TITLE": "Discover projects - XMinds TaskDeck",
+        "PAGE_DESCRIPTION": "Searchable directory of Public Projects in XMinds TaskDeck. Explore backlogs, timelines, issues, and teams. Check out the most liked or most active projects. Filter by Kanban or Scrum.",
         "DISCOVER_TITLE": "Odkryj projekty",
         "DISCOVER_SUBTITLE": "{projects, plural, =1{One public project to discover} other{# public projects to discover}}",
         "MOST_ACTIVE": "Most active",
@@ -1959,8 +1959,8 @@
             "CLEAR": "Clear filters"
         },
         "SEARCH": {
-            "PAGE_TITLE": "Search - Discover projects - Taiga",
-            "PAGE_DESCRIPTION": "Searchable directory of Public Projects in Taiga. Explore backlogs, timelines, issues, and teams. Check out the most liked or most active projects. Filter by Kanban or Scrum.",
+            "PAGE_TITLE": "Search - Discover projects - XMinds TaskDeck",
+            "PAGE_DESCRIPTION": "Searchable directory of Public Projects in XMinds TaskDeck. Explore backlogs, timelines, issues, and teams. Check out the most liked or most active projects. Filter by Kanban or Scrum.",
             "INPUT_PLACEHOLDER": "Type something...",
             "ACTION_TITLE": "Szukaj",
             "RESULTS": "Search results"
