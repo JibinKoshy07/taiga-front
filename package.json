@@ -1,10 +1,11 @@
 {
-  "name": "TaigaIO",
+  "name": "xminds-taskdeck",
   "version": "6.9.0",
-  "description": "Taiga project management system (frontend)",
+  "description": "XMinds TaskDeck project management system (frontend)",
   "main": "index.js",
   "keywords": [
-    "Taiga",
+    "XMinds",
+    "TaskDeck",
     "Agile",
     "Project Management",
     "Github"
@@ -13,7 +14,7 @@
   "license": "AGPL-3.0-or-later",
   "repository": {
     "type": "git",
-    "url": "https://github.com/taigaio/taiga-front.git"
+    "url": "https://github.com/JibinKoshy07/taiga-front.git"
   },
   "scripts": {
     "scss-lint": "gulp scss-lint --fail",

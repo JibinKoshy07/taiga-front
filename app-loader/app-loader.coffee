@@ -113,9 +113,11 @@ loadApp = (emojisPromise) ->
             emojisPromise.then ->
                 angular.bootstrap(document, ['taiga'])
 
-promise = fetch "conf.json"
-promise
-.then((response) => response.json())
+fetch "conf.json"
+.then (response) ->
+    unless response.ok
+        throw new Error("conf.json request failed with status #{response.status}")
+    response.json()
 .then (data) ->
     window.taigaConfig = Object.assign({}, window.taigaConfig, data)
 
@@ -129,7 +131,6 @@ promise
         document.head.appendChild(base)
 
     mainLoad()
-
-promise.catch () ->
+.catch () ->
     console.error "Your conf.json file is not a valid json file, please review it."
     mainLoad()

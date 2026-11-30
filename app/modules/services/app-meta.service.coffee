@@ -54,14 +54,14 @@ class AppMetaService
 
     setTwitterMetas: (title, description) ->
         @._set("twitter:card", "summary")
-        @._set("twitter:site", "@taigaio")
+        @._set("twitter:site", "@xminds")
         @._set("twitter:title", title)
         @._set("twitter:description", truncate(description, 300))
         @._set("twitter:image", "#{window.location.origin}/#{window._version}/images/logo-color.png")
 
     setOpenGraphMetas: (title, description) ->
         @._set("og:type", "object")
-        @._set("og:site_name", "Taiga - Love your projects")
+        @._set("og:site_name", "XMinds TaskDeck")
         @._set("og:title", title)
         @._set("og:description", truncate(description, 300))
         @._set("og:image", "#{window.location.origin}/#{window._version}/images/logo-color.png")

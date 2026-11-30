@@ -1,6 +1,6 @@
 blank_issues_enabled: false
 contact_links:
   - name: ❓ Support Question
-    url: https://community.taiga.io/c/technical/8
+    url: https://github.com/JibinKoshy07/taiga-front/issues
     about: Questions and requests for support
     
